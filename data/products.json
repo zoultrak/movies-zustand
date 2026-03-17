@@ -1,0 +1,62 @@
+[
+    {
+        "id": "prod-01",
+        "name": "Laptop de Desarrollo",
+        "price": 18000,
+        "description": "Laptop optimizada para programación y desarrollo web"
+    },
+    {
+        "id": "prod-02",
+        "name": "Monitor 27 pulgadas",
+        "price": 5200,
+        "description": "Monitor IPS de alta resolución para trabajo profesional"
+    },
+    {
+        "id": "prod-03",
+        "name": "Teclado Mecánico",
+        "price": 1500,
+        "description": "Teclado mecánico con retroiluminación RGB"
+    },
+    {
+        "id": "prod-04",
+        "name": "Mouse Inalámbrico",
+        "price": 800,
+        "description": "Mouse ergonómico inalámbrico para oficina"
+    },
+    {
+        "id": "prod-05",
+        "name": "Disco SSD 1TB",
+        "price": 2200,
+        "description": "Unidad de estado sólido de alta velocidad"
+    },
+    {
+        "id": "prod-06",
+        "name": "Memoria RAM 16GB",
+        "price": 1700,
+        "description": "Memoria DDR4 para estaciones de trabajo"
+    },
+    {
+        "id": "prod-07",
+        "name": "Webcam HD",
+        "price": 900,
+        "description": "Cámara web para videoconferencias"
+    },
+    {
+        "id": "prod-08",
+        "name": "Audífonos Bluetooth",
+        "price": 1300,
+        "description": "Audífonos inalámbricos con cancelación de ruido"
+    },
+    {
+        "id": "prod-09",
+        "name": "Base de Enfriamiento",
+        "price": 600,
+        "description": "Base con ventiladores para laptop"
+    },
+    {
+        "id": "prod-10",
+        "name": "Dock USB-C",
+        "price": 2100,
+        "description": "Estación de conexión con múltiples puertos"
+    }
+]
