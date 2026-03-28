@@ -1,12 +1,12 @@
 import { Product } from "@/types/product"
 
 interface Props {
-    product: Product
+  product: Product
 }
 
 export default function ProductCard({ product }: Props) {
-    return (
-        <div
+  return (
+     <div
             className="border rounded-lg shadow-md p-4 bg-slate-900/50 "
             data-testid={`product-card-${product.id}`}
         >
@@ -22,7 +22,5 @@ export default function ProductCard({ product }: Props) {
                 ${product.price}
             </p>
         </div>
-    )
+  )
 }
-
-
